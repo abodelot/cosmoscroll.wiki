@@ -8,7 +8,7 @@ Windows | Application Data/cosmoscroll/cosmoscroll.ini
 Linux   | ~/.config/cosmoscroll/cosmoscroll.ini
 Mac OS  | ~/Library/Application Support/cosmoscroll/cosmoscroll.ini
 
-If you don't want Cosmoscroll to save your configuration in this directory, you can set another location for saving this file, using the `-config` option in command line (see also CommandLineArguments).
+If you don't want Cosmoscroll to save your configuration in this directory, you can set another location for saving this file, using the `-config` option in command line (see also [[CommandLineArguments]]).
 
 If you want to reset the game, simply delete this file, a new one will be created next time you launch the game.
 Take note you will lost your whole configuration (scores, level  progression, settings, etc.) by deleting this file.
