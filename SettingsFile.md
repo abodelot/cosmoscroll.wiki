@@ -56,6 +56,7 @@ language = fr    # language file (resources/lang/{language}.lang)
 panel_on_top = 1 # show control panel on top (1) or bottom (0)
 
 [Window]
-fullscreen = 0  # windowed (0) or fullscreen (1) mode
-vsync = 0       # enable (0) or disable (1) vertical synchronization
+width = 640   # window's width resolution
+height = 480  # window's height resolution
+vsync = 0     # enable (0) or disable (1) vertical synchronization
 ```
