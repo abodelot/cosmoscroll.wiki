@@ -6,6 +6,7 @@ Welcome to the Cosmoscroll wiki!
 - [[Command line arguments|CommandLineArguments]]
 
 **Developer Information**:
-- [[Settings management|SettingsFile]] 
 - [[Guide to internationalization|Internationalization]]
+- [[Coding style|CodingStyle]]
+- [[Settings management|SettingsFile]] 
 - [[Level scripting|LevelScripting]]
