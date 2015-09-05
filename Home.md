@@ -1,4 +1,4 @@
-![CosmoScroll](https://raw.githubusercontent.com/abodelot/cosmoscroll/master/bin/resources/images/gui/cosmoscroll-logo.png)
+![CosmoScroll](https://raw.githubusercontent.com/abodelot/cosmoscroll/master/resources/images/gui/cosmoscroll-logo.png)
 
 Welcome to the Cosmoscroll wiki!
 
